@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canvas Drawing App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Canvas Drawing App</h1>
+    <div class="tools">
+      <div class="colorInput">
+        <label for="color">Color:</label>
+        <input type="color" id="color" value="#000000" />
+      </div>
+      <div class="brushSizeInput">
+        <label for="BrushSize">Brush Size:</label>
+        <input type="range" id="BrushSize" min="1" max="20" value="1" />
+      </div>
+      <button id="pen" class="active btn" aria-label="Pen tool">Pen</button>
+      <button id="eraser" class="btn" aria-label="Eraser tool">Eraser</button>
+      <button id="square" class="btn" aria-label="Square tool">Square</button>
+      <button id="clean" class="btn" aria-label="Clear canvas">Clean</button>
+      <button id="download" class="btn" aria-label="Download drawing">Download Drawing</button>
+    </div>
+    <canvas id="canvas" tabindex="0" role="img" aria-label="Drawing canvas"></canvas>
+  </body>
+  <script src="./script.js"></script>
+</html>
